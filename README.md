@@ -1,6 +1,23 @@
 # Fab
 
-Fab is an AI-powered development workspace manager. It spins up isolated Docker containers — each with a cloned repository, running dev servers, and an AI coding agent (OpenCode) — so you can delegate coding tasks and get back branches, commits, and pull requests.
+Fab is an AI-powered development workspace manager. It spins up isolated Docker containers — each with a cloned repository, running dev servers, and an AI coding agent ([OpenCode](https://opencode.ai)) — so you can delegate coding tasks and get back branches, commits, and pull requests.
+
+## Why This Exists
+
+I built Fab because I got tired of waiting for a vendor to ship this. All I wanted was:
+
+- **Multiple simultaneous workspaces** on my own machine, isolated from each other with Docker
+- **AI agents (OpenCode) running inside those containers**, doing the actual development work, with a choice of frontier models
+- **Dev server access** — run multiple dev servers per workspace and reach them via unique URLs
+- **Automatic commits and PRs** — when the agent finishes, it pushes a branch and opens a pull request
+- **CI monitoring** — watch CI results and automatically prompt the agent to fix failures
+
+I am entirely confident a vendor will build this properly and I will switch to them the moment that happens. I wish someone would hurry up! :-)
+
+## Caveats
+
+- I'm maintaining this for myself, but feel free to do whatever you like with it (MIT licensed).
+- There are definitely security holes. I only run this on my own dev server with my own input. You should do the same.
 
 ## Prerequisites
 
